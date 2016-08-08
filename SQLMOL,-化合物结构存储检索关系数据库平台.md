@@ -1,4 +1,4 @@
-SQLMOL是我的第一个开源软件项目，发布在Google code上。是2009年春节假期的空闲时间的成果。
+SQLMOL是我的第一个开源软件项目，发布在Google code上。是2009年春节假期的空闲时间的成果。2016年转移到GitHub上 https://github.com/CharlieZhu/sqlmol 。
 
 作为一个基于关系数据库的化合物结构存储检索关系数据库平台，不同于之前介绍的各类方案，这个方案不需要Cartridge/CLR/UDF等数据库插件，只需要标准的关系数据库环境，用SQL程序即可实现功能。
 

@@ -10,3 +10,7 @@ Features
 * 产品购买渠道、现货提示；
   Compound products commercial information, price and availability. 
 
+![labnovo reader screenshot](https://raw.githubusercontent.com/LABnovo/blog/gh-pages/images/2016-08-22%20(1).png)
+
+![labnovo reader screenshot](https://raw.githubusercontent.com/LABnovo/blog/gh-pages/images/2016-08-22%20(2).png)
+
